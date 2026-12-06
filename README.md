@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Build with purpose. Explore without limits." width="100%"/>
+<img src="./assets/open-lab-banner.svg" alt="Build with purpose. Explore without limits." width="100%"/>
 
 **Open-source software · Creative engineering · Curious by design**
 
