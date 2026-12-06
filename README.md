@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Maneesh Nandan — Build with purpose. Explore without limits." width="100%"/>
+<img src="./assets/hero.svg" alt="Build with purpose. Explore without limits." width="100%"/>
 
-**Senior Software Engineer · Open-source builder · Curious by design**
+**Open-source software · Creative engineering · Curious by design**
 
 [![Explore repositories](https://img.shields.io/badge/Explore-repositories-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ManeeshNandan?tab=repositories)
 [![Follow](https://img.shields.io/badge/Follow-my%20journey-0891b2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ManeeshNandan)
 
 </div>
 
-## 01 / About me
+## 01 / The mission
 
-I'm Maneesh, a software engineer from Kerala, India, with 11+ years of experience building applications, APIs and data-driven systems. I enjoy turning complex problems into reliable software, and experimenting with ideas that make technology more useful, accessible and fun.
+Turning complex problems into reliable software and exploring ideas that make technology more useful, accessible and fun.
 
 - **Engineering:** Python, Django, REST APIs, enterprise integrations and full-stack applications.
 - **Systems:** Databases, asynchronous processing, Linux, deployment and automation.
