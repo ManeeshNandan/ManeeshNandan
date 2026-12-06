@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
+<title id="title">Build with purpose. Explore without limits.</title>
+<desc id="desc">Midnight violet developer portfolio banner with orbital paths, stars and a code symbol.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#100e24"/><stop offset="1" stop-color="#20224b"/></linearGradient>
+ <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#c4a2ff"/><stop offset="1" stop-color="#69e8ed"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#7951d3" stop-opacity=".52"/><stop offset="1" stop-color="#7951d3" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a6b1dd" stroke-opacity=".09"/></pattern>
+ <clipPath id="clip"><rect x="1" y="1" width="1118" height="338" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1120" height="340" fill="url(#bg)"/>
+<rect width="1120" height="340" fill="url(#grid)"/>
+<ellipse cx="932" cy="152" rx="280" ry="230" fill="url(#glow)"/>
+<path d="M0 281H1120" stroke="#a9a5e1" stroke-opacity=".23"/>
+<g transform="translate(875 157)" fill="none">
+<circle r="106" stroke="#ada5fb" stroke-opacity=".24"/>
+<circle r="77" stroke="#ada5fb" stroke-opacity=".24" stroke-dasharray="3 8"/>
+<ellipse rx="157" ry="68" transform="rotate(-36)" stroke="#bc9cff" stroke-opacity=".76" stroke-width="1.5"/>
+<ellipse rx="147" ry="57" transform="rotate(43)" stroke="#67e6ec" stroke-opacity=".65" stroke-width="1.5"/>
+<circle cx="0" cy="-106" r="4" fill="#c6adff"/>
+<circle cx="118" cy="-79" r="6" fill="#d7bbff"/>
+<circle cx="-98" cy="-82" r="4" fill="#75e8ed"/>
+<circle cx="0" cy="106" r="3" fill="#75e8ed"/>
+<rect x="-61" y="-61" width="122" height="122" rx="32" fill="#16152f" stroke="url(#accent)" stroke-width="1.6" transform="rotate(-10)"/>
+<text x="0" y="16" text-anchor="middle" font-size="47" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="-4" fill="url(#accent)">&lt;/&gt;</text>
+</g>
+<g fill="#bec6f3" font-family="monospace" font-size="14" letter-spacing="2.5">
+<text x="56" y="54">●  INDEPENDENT PROJECT LAB</text>
+<text x="56" y="317" font-size="13" letter-spacing="1.1">01 / ENGINEERING</text>
+<text x="302" y="317" font-size="13" letter-spacing="1.1">02 / OPEN SOURCE</text>
+<text x="545" y="317" font-size="13" letter-spacing="1.1">03 / CURIOSITY</text>
+<text x="1064" y="317" text-anchor="end" font-size="13" letter-spacing="1.1">ALWAYS EXPLORING</text>
+</g>
+<text x="52" y="125" font-size="60" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="-2" fill="#f5f5ff">The Open Lab</text>
+<text x="56" y="171" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="url(#accent)">Build with purpose.</text>
+<text x="56" y="204" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="url(#accent)">Explore without limits.</text>
+<text x="57" y="249" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#c2c5e7">Software engineering  /  Data  /  Creative technology</text>
+<g stroke="#d5caff" stroke-width="1.2" stroke-linecap="round">
+<path d="M1025 40v14m-7-7h14M712 69v10m-5-5h10M1030 216v12m-6-6h12"/>
+</g>
+</g>
+<rect x="1" y="1" width="1118" height="338" rx="24" fill="none" stroke="#8e85c1" stroke-opacity=".5"/>
+</svg>
