@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
-<title id="title">Maneesh Nandan — Build with purpose. Explore without limits.</title>
-<desc id="desc">Midnight violet developer portfolio banner with orbital paths, stars and a monogram.</desc>
+<title id="title">Build with purpose. Explore without limits.</title>
+<desc id="desc">Midnight violet developer portfolio banner with orbital paths, stars and a code symbol.</desc>
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#100e24"/><stop offset="1" stop-color="#20224b"/></linearGradient>
  <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#c4a2ff"/><stop offset="1" stop-color="#69e8ed"/></linearGradient>
@@ -23,16 +23,16 @@
 <circle cx="-98" cy="-82" r="4" fill="#75e8ed"/>
 <circle cx="0" cy="106" r="3" fill="#75e8ed"/>
 <rect x="-61" y="-61" width="122" height="122" rx="32" fill="#16152f" stroke="url(#accent)" stroke-width="1.6" transform="rotate(-10)"/>
-<text x="0" y="16" text-anchor="middle" font-size="47" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="-4" fill="url(#accent)">MN</text>
+<text x="0" y="16" text-anchor="middle" font-size="47" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="-4" fill="url(#accent)">&lt;/&gt;</text>
 </g>
 <g fill="#bec6f3" font-family="monospace" font-size="14" letter-spacing="2.5">
 <text x="56" y="54">●  INDEPENDENT PROJECT LAB</text>
 <text x="56" y="317" font-size="13" letter-spacing="1.1">01 / ENGINEERING</text>
 <text x="302" y="317" font-size="13" letter-spacing="1.1">02 / OPEN SOURCE</text>
 <text x="545" y="317" font-size="13" letter-spacing="1.1">03 / CURIOSITY</text>
-<text x="1064" y="317" text-anchor="end" font-size="13" letter-spacing="1.1">INDIA / WORLDWIDE</text>
+<text x="1064" y="317" text-anchor="end" font-size="13" letter-spacing="1.1">ALWAYS EXPLORING</text>
 </g>
-<text x="52" y="125" font-size="60" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="-2" fill="#f5f5ff">Maneesh Nandan</text>
+<text x="52" y="125" font-size="60" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="-2" fill="#f5f5ff">The Open Lab</text>
 <text x="56" y="171" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="url(#accent)">Build with purpose.</text>
 <text x="56" y="204" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="url(#accent)">Explore without limits.</text>
 <text x="57" y="249" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#c2c5e7">Software engineering  /  Data  /  Creative technology</text>
