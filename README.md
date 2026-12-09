@@ -4,6 +4,10 @@
 
 **Open-source software · Creative engineering · Curious by design**
 
+[![Explore 3D portfolio](https://img.shields.io/badge/Explore-3D%20portfolio-087e96?style=for-the-badge&logo=github&logoColor=white)](https://maneeshnandan.github.io/ManeeshNandan/)
+
+<sub>[Portfolio source](./index.html) · GitHub Pages publication requires main / root.</sub>
+
 [![Explore repositories](https://img.shields.io/badge/Explore-repositories-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ManeeshNandan?tab=repositories)
 [![Follow](https://img.shields.io/badge/Follow-my%20journey-0891b2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ManeeshNandan)
 
